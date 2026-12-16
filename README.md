@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/quorum-site/quorum-protocol">Website repo</a>
+  <a href="https://quorum-site-roan.vercel.app">quorum-site-roan.vercel.app</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/quorum-site">GitHub</a>
 </p>
