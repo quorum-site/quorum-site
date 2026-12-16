@@ -51,12 +51,31 @@
   </tr>
 </table>
 
+## The gateway
+
+One file, no dependencies, Node.js 18 or newer. Your keys stay on your machine; config and usage log never leave it. Nothing here sends a transaction.
+
+<p align="center">
+  <img src="assets/quorum-post-05.jpg" alt="Quorum gateway: verifier agents vote before execution" width="100%">
+</p>
+
+```bash
+git clone https://github.com/quorum-site/gateway
+npm install -g ./gateway
+quorum login
+quorum keys add my-agent
+quorum guard 0xe09b7b82015551f961ad2ea0100409d5e30de3ee
+quorum start
+```
+
+Then point your agent at the gateway and every on-chain action waits for the verifier vote. `quorum guard <contract>` researches a token live before you touch it.
+
 ## Repositories
 
 | Repository | What is inside |
 |---|---|
 | [quorum-protocol](https://github.com/quorum-site/quorum-protocol) | The Quorum Protocol website: voting chamber, consensus simulator, and live Guard token research. |
-| [quorum-site](https://github.com/quorum-site/quorum-site) | This profile. |
+| [gateway](https://github.com/quorum-site/gateway) | The `quorum` CLI: local gateway, agent keys, and live Guard checks. |
 
 ## Follow along
 
