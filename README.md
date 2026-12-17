@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://quorum-site-roan.vercel.app">quorum-site-roan.vercel.app</a>
+  <a href="https://www.usequorum.tech">quorum-site-roan.vercel.app</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/quorum-site">GitHub</a>
 </p>
@@ -80,7 +80,7 @@ Then point your agent at the gateway and every on-chain action waits for the ver
 ## Follow along
 
 - X: [@usequorumtech](https://x.com/usequorumtech)
-- Website: https://quorum-site-roan.vercel.app
+- Website: https://www.usequorum.tech
 
 $QUORUM is coming soon on Pons. There is no contract address yet, any token claiming to be QUORUM before launch is a copycat.
 
