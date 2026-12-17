@@ -79,6 +79,9 @@ Then point your agent at the gateway and every on-chain action waits for the ver
 
 ## Follow along
 
+- X: [@usequorumtech](https://x.com/usequorumtech)
+- Website: https://quorum-site-roan.vercel.app
+
 $QUORUM is coming soon on Pons. There is no contract address yet, any token claiming to be QUORUM before launch is a copycat.
 
 Quorum Protocol is an independent project, not affiliated with Robinhood or Pons.
