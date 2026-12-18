@@ -28,7 +28,7 @@
 | **Guard** | Paste a Robinhood Chain token contract and Guard researches it live: liquidity, volume, pair age, website and socials, bundle and sniper risk estimates, then a 0-100 score with reasons. |
 | **Receipts** | Every decision leaves a signed receipt, so anyone can verify who voted, what was approved, and why. |
 | **MCP tools** | Quorum plugs into agent stacks through MCP, so voting happens inside the tool call, not around it. |
-| **Robinhood Chain** | Built for Robinhood Chain (4663) and Pons launches. $QUORUM coming soon on Pons, no contract address yet. |
+| **Robinhood Chain** | Built for Robinhood Chain (4663) and Pons launches. $QUORUM is live on Pons — CA `0x0e74f8d8db7e7244656f7e0baa2a230366467065`. |
 
 ## How consensus works
 
@@ -82,6 +82,6 @@ Then point your agent at the gateway and every on-chain action waits for the ver
 - X: [@usequorumtech](https://x.com/usequorumtech)
 - Website: https://www.usequorum.tech
 
-$QUORUM is coming soon on Pons. There is no contract address yet, any token claiming to be QUORUM before launch is a copycat.
+$QUORUM is live on Pons. CA: `0x0e74f8d8db7e7244656f7e0baa2a230366467065` — any other QUORUM token is a copycat, and Guard will BLOCK it.
 
 Quorum Protocol is an independent project, not affiliated with Robinhood or Pons.
